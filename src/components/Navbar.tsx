@@ -1,0 +1,28 @@
+import { Moon } from 'lucide-react'
+import Link from 'next/link'
+import React from 'react'
+import { Avatar, AvatarFallback, AvatarImage } from './ui/avatar'
+
+const Navbar = () => {
+  return (
+   <nav className='p-4 flex items-center justify-between '>
+      {/* left side  */}
+      collapse Button
+
+      {/* Right */}
+
+     <div className=" flex items-center justify-between">
+      <Link href="/">Dashboard</Link>
+        
+      <Moon/>
+
+      <Avatar>
+        <AvatarImage src="https://github.com/shadcn.png" />
+        <AvatarFallback>CN</AvatarFallback>
+      </Avatar>
+     </div>
+   </nav>
+  )
+}
+
+export default Navbar
